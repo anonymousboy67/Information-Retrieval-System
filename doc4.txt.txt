@@ -1,0 +1,2 @@
+Web development requires knowledge of HTML, CSS, and JavaScript. Modern frameworks 
+like React and Angular make building interactive websites easier.

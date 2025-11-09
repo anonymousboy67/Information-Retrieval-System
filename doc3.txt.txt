@@ -1,0 +1,2 @@
+Data science involves extracting insights from data using statistics and programming. 
+Data scientists use tools like Python, R, and SQL to analyze large datasets.
